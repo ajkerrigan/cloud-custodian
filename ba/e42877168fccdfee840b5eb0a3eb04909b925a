@@ -1,0 +1,19 @@
+docker/c7n-left
+  s_6c6203d1dc78a7::t_6692e7e3cbbf12 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bae42877168fccdfee840b5eb0a3eb04909b925a",
+  "prompts": {},
+  "sessions": {
+    "s_6c6203d1dc78a7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8b14442b-1b01-48d1-a409-21bbb9c773d3",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "AJ Kerrigan <aj@stacklet.io>"
+    }
+  }
+}
